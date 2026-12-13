@@ -1,0 +1,15 @@
+{
+    "Sandbox_ConfigurableStealthAttacks": "Configurable Stealth Attacks",
+    "Sandbox_ConfigurableStealthAttacks_MinMultiplier": "Minimum Critical Multiplier",
+    "Sandbox_ConfigurableStealthAttacks_MinMultiplier_tooltip": "The least damage a sneak attack does, as a multiple of a normal hit. A sneak attack is any hit on a zombie that hasn't noticed you: one that isn't chasing or attacking you. Shoves don't count; stomps do.\\nEach sneak attack rolls a random multiplier between this and the maximum below. 1.0 is a normal hit, 1.5 is 50%% more damage.\\nSet both to 1.0 to turn critical damage off.",
+    "Sandbox_ConfigurableStealthAttacks_MaxMultiplier": "Maximum Critical Multiplier",
+    "Sandbox_ConfigurableStealthAttacks_MaxMultiplier_tooltip": "The most damage a sneak attack does, as a multiple of a normal hit. 2.0 is double damage.\\nSet it to the same value as the minimum for the same multiplier every time. If it's below the minimum, the two are swapped.",
+    "Sandbox_ConfigurableStealthAttacks_InstantKill": "Sneak Attacks Are Instant Kills",
+    "Sandbox_ConfigurableStealthAttacks_InstantKill_tooltip": "Every sneak attack kills the zombie outright, however much health it has. Overrides the multipliers above.\\nShoves still don't count, and neither do firearms if the next option is off. A hit the game rules does no damage doesn't kill.",
+    "Sandbox_ConfigurableStealthAttacks_BehindCountsAsUnaware": "Attacks From Behind Are Sneak Attacks",
+    "Sandbox_ConfigurableStealthAttacks_BehindCountsAsUnaware_tooltip": "Any hit from behind a zombie is a sneak attack, even if the zombie is chasing or attacking you, so it does critical damage, or kills with instant kills on.\\nBehind means you are within about 53 degrees of straight behind it: the game's own test for a hit from behind.",
+    "Sandbox_ConfigurableStealthAttacks_IncludeFirearms": "Firearms Can Sneak Attack",
+    "Sandbox_ConfigurableStealthAttacks_IncludeFirearms_tooltip": "Whether shots from firearms on a zombie that hasn't noticed you are sneak attacks too. Melee weapons and bare hands always are.\\nEvery pellet of a shotgun blast that hits an unaware zombie counts.",
+    "Sandbox_ConfigurableStealthAttacks_ShowText": "Show Sneak Attack Text",
+    "Sandbox_ConfigurableStealthAttacks_ShowText_tooltip": "Shows \"Sneak Attack!\" above your character when you land one."
+}

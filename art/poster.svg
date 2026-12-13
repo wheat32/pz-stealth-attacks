@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="burst" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0.45" stop-color="#f08a2c"/><stop offset="1" stop-color="#c4321f"/>
+    </radialGradient>
+    <radialGradient id="sclera" cx="0.5" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#f6f1df"/><stop offset="1" stop-color="#c8bf9f"/>
+    </radialGradient>
+    <radialGradient id="iris" cx="0.42" cy="0.38" r="0.7">
+      <stop offset="0" stop-color="#e3eb7a"/><stop offset="0.6" stop-color="#a7b83a"/>
+      <stop offset="1" stop-color="#5f6f18"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c8784"/><stop offset="0.45" stop-color="#b9c2bf"/>
+      <stop offset="1" stop-color="#eef2f0"/>
+    </linearGradient>
+    <linearGradient id="steelDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9aa4a1"/><stop offset="1" stop-color="#596360"/>
+    </linearGradient>
+    <linearGradient id="grip" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4a4d48"/><stop offset="1" stop-color="#25272a"/>
+    </linearGradient>
+    <radialGradient id="bg" cx="0.5" cy="0.45" r="0.7">
+      <stop offset="0" stop-color="#3b4636"/><stop offset="1" stop-color="#121611"/>
+    </radialGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <text x="256" y="60" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="40" letter-spacing="6" fill="#000" fill-opacity="0.55" transform="translate(0 4)">CONFIGURABLE</text><text x="256" y="60" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="40" letter-spacing="6" fill="#ece6d2">CONFIGURABLE</text>
+  <text x="256" y="122" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="62" letter-spacing="3" fill="#000" fill-opacity="0.55" transform="translate(0 4)">STEALTH ATTACKS</text><text x="256" y="122" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="62" letter-spacing="3" fill="#ece6d2">STEALTH ATTACKS</text>
+  <g transform="translate(256 292) scale(1.18) translate(-128 -128)">
+    <path d="M 234.95,112.97 L 191.67,134.52 L 214.62,159.00 L 181.34,163.36 L 201.12,207.48 L 158.80,184.10 L 151.69,216.90 L 129.20,191.99 L 104.13,233.33 L 99.33,185.22 L 68.30,198.00 L 76.02,165.34 L 27.76,168.19 L 64.62,136.91 L 36.48,118.63 L 67.74,106.43 L 37.98,68.33 L 84.67,80.90 L 83.72,47.36 L 111.52,66.16 L 125.97,20.02 L 142.15,65.58 L 169.22,45.75 L 169.53,79.31 L 215.71,64.99 L 187.40,104.18 Z" fill="url(#burst)" stroke="#141716" stroke-width="9" stroke-linejoin="round"/><path d="M 211.18,116.31 L 177.74,133.09 L 197.67,152.94 L 169.68,155.62 L 184.87,189.82 L 152.06,171.83 L 147.06,199.50 L 128.94,177.99 L 109.43,209.92 L 105.60,172.70 L 79.98,184.30 L 87.39,157.17 L 50.03,159.26 L 78.49,134.96 L 54.38,120.46 L 80.92,111.15 L 57.98,81.59 L 94.15,91.20 L 92.39,63.13 L 115.12,79.69 L 126.42,44.01 L 139.05,79.24 L 161.15,61.84 L 160.45,89.96 L 196.22,78.99 L 174.41,109.39 Z" fill="#ffd45c" fill-opacity="0.55"/>
+    
+    <path d="M 26,128 C 70,66 186,66 230,128 C 186,190 70,190 26,128 Z" fill="#141716" stroke="#141716" stroke-width="18" stroke-linejoin="round"/>
+    <path d="M 26,128 C 70,66 186,66 230,128 C 186,190 70,190 26,128 Z" fill="url(#sclera)"/>
+    <path d="M 52,124 C 64,120 72,124 82,118" stroke="#b8402e" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-opacity="0.8"/><path d="M 56,136 C 66,140 74,136 84,142" stroke="#b8402e" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-opacity="0.8"/><path d="M 204,122 C 192,118 186,124 176,120" stroke="#b8402e" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-opacity="0.8"/><path d="M 200,138 C 190,142 182,136 172,140" stroke="#b8402e" stroke-width="2.5" stroke-linecap="round" fill="none" stroke-opacity="0.8"/>
+    <circle cx="128" cy="128" r="38" fill="url(#iris)" stroke="#141716" stroke-width="6"/>
+    <circle cx="128" cy="128" r="16" fill="#141716"/>
+    <circle cx="115" cy="114" r="7" fill="#ffffff" fill-opacity="0.85"/>
+    <g transform="translate(22 20) rotate(42 128 128)">
+    <g stroke="#141716" stroke-width="12" stroke-linejoin="round"><path fill="#141716" d="M 112,152 L 112,42 C 112,26 120,14 134,4 C 142,30 148,62 148,102 L 148,152 Z"/><rect x="92" y="148" width="74" height="15" rx="6" fill="#141716"/><rect x="115" y="160" width="28" height="72" rx="9" fill="#141716"/><rect x="110" y="226" width="38" height="18" rx="7" fill="#141716"/></g>
+    <path fill="url(#steel)" d="M 112,152 L 112,42 C 112,26 120,14 134,4 C 142,30 148,62 148,102 L 148,152 Z"/>
+    <path d="M 141,150 L 141,100 C 141,66 137,36 132,16" stroke="#ffffff" stroke-opacity="0.7"
+          stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M 122,142 L 122,52" stroke="#5d6765" stroke-opacity="0.8" stroke-width="5" stroke-linecap="round"/>
+    <rect x="92" y="148" width="74" height="15" rx="6" fill="url(#steelDark)"/>
+    <rect x="115" y="160" width="28" height="72" rx="9" fill="url(#grip)"/><rect x="118" y="172" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="186" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="200" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="214" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/>
+    <rect x="110" y="226" width="38" height="18" rx="7" fill="url(#steelDark)"/></g></g>
+  <text x="256" y="484" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="22" letter-spacing="3"
+        fill="#bdb7a2">1.5× – 2× DAMAGE ON UNAWARE ZOMBIES</text>
+</svg>

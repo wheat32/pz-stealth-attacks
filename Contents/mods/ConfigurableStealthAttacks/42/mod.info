@@ -1,0 +1,8 @@
+name=Configurable Stealth Attacks
+id=ConfigurableStealthAttacks
+poster=poster.png
+icon=icon.png
+author=Nick
+modversion=1.0.0
+versionMin=42.22.0
+description=Attacks on a zombie that hasn't noticed you are critical hits, doing 1.5x to 2x damage by default. The range is configurable. Optional settings, off by default, make sneak attacks instant kills and make every hit from behind a sneak attack. Works with melee weapons and bare hands, and optionally firearms. Everything is in sandbox options.

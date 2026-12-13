@@ -1,0 +1,53 @@
+VERSION = 1,
+
+option ConfigurableStealthAttacks.MinMultiplier
+{
+    type = double,
+    min = 1.0,
+    max = 10.0,
+    default = 1.5,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_MinMultiplier,
+}
+
+option ConfigurableStealthAttacks.MaxMultiplier
+{
+    type = double,
+    min = 1.0,
+    max = 10.0,
+    default = 2.0,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_MaxMultiplier,
+}
+
+option ConfigurableStealthAttacks.InstantKill
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_InstantKill,
+}
+
+option ConfigurableStealthAttacks.BehindCountsAsUnaware
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_BehindCountsAsUnaware,
+}
+
+option ConfigurableStealthAttacks.IncludeFirearms
+{
+    type = boolean,
+    default = false,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_IncludeFirearms,
+}
+
+option ConfigurableStealthAttacks.ShowText
+{
+    type = boolean,
+    default = true,
+    page = ConfigurableStealthAttacks,
+    translation = ConfigurableStealthAttacks_ShowText,
+}
