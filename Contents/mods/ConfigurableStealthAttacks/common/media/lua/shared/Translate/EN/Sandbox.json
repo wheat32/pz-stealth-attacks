@@ -3,7 +3,7 @@
     "Sandbox_ConfigurableStealthAttacks_MinMultiplier": "Minimum Critical Multiplier",
     "Sandbox_ConfigurableStealthAttacks_MinMultiplier_tooltip": "The least damage a sneak attack does, as a multiple of a normal hit. A sneak attack is any hit on a zombie that hasn't noticed you: one that isn't chasing or attacking you. Shoves don't count; stomps do.\\nEach sneak attack rolls a random multiplier between this and the maximum below. 1.0 is a normal hit, 1.5 is 50%% more damage.\\nSet both to 1.0 to turn critical damage off.",
     "Sandbox_ConfigurableStealthAttacks_MaxMultiplier": "Maximum Critical Multiplier",
-    "Sandbox_ConfigurableStealthAttacks_MaxMultiplier_tooltip": "The most damage a sneak attack does, as a multiple of a normal hit. 2.0 is double damage.\\nSet it to the same value as the minimum for the same multiplier every time. If it's below the minimum, the two are swapped.",
+    "Sandbox_ConfigurableStealthAttacks_MaxMultiplier_tooltip": "The most damage a sneak attack does, as a multiple of a normal hit. 2.0 is double damage, 3.0 is triple.\\nSet it to the same value as the minimum for the same multiplier every time. If it's below the minimum, the two are swapped.",
     "Sandbox_ConfigurableStealthAttacks_InstantKill": "Sneak Attacks Are Instant Kills",
     "Sandbox_ConfigurableStealthAttacks_InstantKill_tooltip": "Every sneak attack kills the zombie outright, however much health it has. Overrides the multipliers above.\\nShoves still don't count, and neither do firearms if the next option is off. A hit the game rules does no damage doesn't kill.",
     "Sandbox_ConfigurableStealthAttacks_BehindCountsAsUnaware": "Attacks From Behind Are Sneak Attacks",

@@ -45,11 +45,11 @@ local DOUBLE_GUNS = with(DOUBLE, { IncludeFirearms = true })
 ---------------------------------------------------------------------------
 -- Config
 
-test("defaults: 1.5x to 2x, no instant kill, behind doesn't count, melee only, text shown", function()
+test("defaults: 2x to 3x, no instant kill, behind doesn't count, melee only, text shown", function()
     local mod = loadMod()
     local low, high = mod.Config.multiplierRange()
-    eq(low, 1.5, "min")
-    eq(high, 2, "max")
+    eq(low, 2, "min")
+    eq(high, 3, "max")
     eq(mod.Config.instantKill(), false, "instant kill")
     eq(mod.Config.behindCountsAsUnaware(), false, "behind")
     eq(mod.Config.includeFirearms(), false, "firearms")
@@ -71,9 +71,9 @@ end)
 test("the roll spreads evenly between the minimum and maximum", function()
     local mod = loadMod()
     Mock.rolls = { 0, 0.4, 0.999 }
-    near(mod.Config.rollMultiplier(), 1.5, 1e-12, "bottom")
-    near(mod.Config.rollMultiplier(), 1.7, 1e-12, "40%")
-    near(mod.Config.rollMultiplier(), 1.9995, 1e-12, "top")
+    near(mod.Config.rollMultiplier(), 2.0, 1e-12, "bottom")
+    near(mod.Config.rollMultiplier(), 2.4, 1e-12, "40%")
+    near(mod.Config.rollMultiplier(), 2.999, 1e-12, "top")
     SandboxVars.ConfigurableStealthAttacks.MinMultiplier = 1.8
     SandboxVars.ConfigurableStealthAttacks.MaxMultiplier = 1.8
     eq(mod.Config.rollMultiplier(), 1.8, "fixed")
@@ -90,15 +90,15 @@ test("a zombie that hasn't noticed you takes the multiplied damage", function()
     eq(z.killedBy, nil, "still alive")
 end)
 
-test("the default roll lands between 1.5x and 2x", function()
+test("the default roll lands between 2x and 3x", function()
     loadMod()
     local p = Mock.Player()
     local z1, z2 = Mock.Zombie({ health = 1.8 }), Mock.Zombie({ health = 1.8 })
     Mock.rolls = { 0, 1 }
     Mock.hit(p, z1, Mock.Weapon(), 0.4)
     Mock.hit(p, z2, Mock.Weapon(), 0.4)
-    near(z1.health, 1.8 - 1.5 * 0.4, 1e-6, "1.5x")
-    near(z2.health, 1.8 - 2.0 * 0.4, 1e-6, "2x")
+    near(z1.health, 1.8 - 2.0 * 0.4, 1e-6, "2x")
+    near(z2.health, 1.8 - 3.0 * 0.4, 1e-6, "3x")
 end)
 
 test("a zombie chasing or attacking you takes normal damage", function()
@@ -431,7 +431,7 @@ test("settings are logged at start and when they change", function()
     loadMod()
     Mock.fire("OnGameStart")
     eq(Mock.printed[#Mock.printed],
-        "[ConfigurableStealthAttacks] Settings: sneak attacks do 1.5x to 2x damage, melee only, text shown.", "start")
+        "[ConfigurableStealthAttacks] Settings: sneak attacks do 2x to 3x damage, melee only, text shown.", "start")
     SandboxVars.ConfigurableStealthAttacks.InstantKill = true
     SandboxVars.ConfigurableStealthAttacks.BehindCountsAsUnaware = true
     SandboxVars.ConfigurableStealthAttacks.IncludeFirearms = true

@@ -150,7 +150,7 @@ def poster_svg():
   {title("STEALTH ATTACKS", 122, 62, 3)}
   <g transform="translate(256 292) scale(1.18) translate(-128 -128)">{emblem()}</g>
   <text x="256" y="484" text-anchor="middle" {font} font-size="22" letter-spacing="3"
-        fill="#bdb7a2">1.5× – 2× DAMAGE ON UNAWARE ZOMBIES</text>
+        fill="#bdb7a2">2× – 3× DAMAGE ON UNAWARE ZOMBIES</text>
 </svg>
 """
 

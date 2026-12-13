@@ -5,8 +5,8 @@ local Config = {}
 Config.LOG_PREFIX = "[ConfigurableStealthAttacks] "
 
 Config.DEFAULTS = {
-    MinMultiplier = 1.5,
-    MaxMultiplier = 2.0,
+    MinMultiplier = 2.0,
+    MaxMultiplier = 3.0,
     InstantKill = false,
     BehindCountsAsUnaware = false,
     IncludeFirearms = false,

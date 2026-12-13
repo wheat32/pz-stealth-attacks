@@ -46,5 +46,5 @@
     <rect x="115" y="160" width="28" height="72" rx="9" fill="url(#grip)"/><rect x="118" y="172" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="186" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="200" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/><rect x="118" y="214" width="22" height="4" rx="2" fill="#000" fill-opacity="0.35"/>
     <rect x="110" y="226" width="38" height="18" rx="7" fill="url(#steelDark)"/></g></g>
   <text x="256" y="484" text-anchor="middle" font-family="Open Sans Condensed" font-weight="800" font-size="22" letter-spacing="3"
-        fill="#bdb7a2">1.5× – 2× DAMAGE ON UNAWARE ZOMBIES</text>
+        fill="#bdb7a2">2× – 3× DAMAGE ON UNAWARE ZOMBIES</text>
 </svg>

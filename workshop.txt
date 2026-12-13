@@ -1,11 +1,11 @@
 version=1
 title=Configurable Stealth Attacks
-description=Hit a zombie that hasn't noticed you and it's a critical hit: 1.5x to 2x damage by default, or an instant kill if you want.
+description=Hit a zombie that hasn't noticed you and it's a critical hit: 2x to 3x damage by default, or an instant kill if you want.
 description=
 description=[h2]Features[/h2]
 description=[list]
 description=[*] [b]Sneak attacks:[/b] any hit on a zombie that isn't chasing or attacking you. That includes zombies that are wandering, following a noise, eating, lying in wait, or going after someone else.
-description=[*] [b]Critical damage:[/b] each sneak attack rolls a random multiplier, 1.5x to 2x by default. Both ends of the range are configurable, from 1x to 10x.
+description=[*] [b]Critical damage:[/b] each sneak attack rolls a random multiplier, 2x to 3x by default. Both ends of the range are configurable, from 1x to 10x.
 description=[*] [b]Instant kills[/b] (off by default): every sneak attack kills the zombie outright.
 description=[*] [b]Attacks from behind[/b] (off by default): every hit from behind a zombie is a sneak attack, even if it's chasing you.
 description=[*] Works with melee weapons, bare hands and stomps. [b]Firearms[/b] can count too (off by default). Shoves never count.

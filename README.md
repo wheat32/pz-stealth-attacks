@@ -5,7 +5,7 @@
 A Project Zomboid (Build 42) mod that makes every hit on a zombie that hasn't noticed you a critical hit.
 
 - **Sneak attacks:** a hit on a zombie that isn't chasing or attacking you. Zombies that are wandering, following a noise, eating, lying in wait, or going after someone else haven't noticed you.
-- **Critical damage:** each sneak attack rolls a random multiplier between a minimum and a maximum, 1.5× and 2× by default, configurable from 1× to 10×.
+- **Critical damage:** each sneak attack rolls a random multiplier between a minimum and a maximum, 2× and 3× by default, configurable from 1× to 10×.
 - **Instant kills:** an optional checkbox, off by default, that makes every sneak attack kill the zombie outright.
 - **Attacks from behind:** an optional checkbox, off by default, that makes every hit from behind a sneak attack, even on a zombie that's chasing you.
 - Works with melee weapons, bare hands and stomps, and optionally firearms (off by default). Shoves never count.
@@ -20,8 +20,8 @@ You'll find them under **Configurable Stealth Attacks** in the sandbox settings.
 
 | Option | Default | What it does |
 | --- | --- | --- |
-| Minimum Critical Multiplier | 1.5 | The least damage a sneak attack does, as a multiple of a normal hit, from 1.0 to 10.0. |
-| Maximum Critical Multiplier | 2.0 | The most damage a sneak attack does. Each sneak attack rolls evenly between the two. Set them equal for the same multiplier every time, or both to 1.0 to turn critical damage off. If the maximum is below the minimum, the two are swapped. |
+| Minimum Critical Multiplier | 2.0 | The least damage a sneak attack does, as a multiple of a normal hit, from 1.0 to 10.0. |
+| Maximum Critical Multiplier | 3.0 | The most damage a sneak attack does. Each sneak attack rolls evenly between the two. Set them equal for the same multiplier every time, or both to 1.0 to turn critical damage off. If the maximum is below the minimum, the two are swapped. |
 | Sneak Attacks Are Instant Kills | off | Every sneak attack kills the zombie, however much health it has. Overrides the two multipliers. |
 | Attacks From Behind Are Sneak Attacks | off | Every hit from behind a zombie is a sneak attack, even if the zombie is chasing or attacking you: critical damage, or a kill with instant kills on. Behind means within about 53° of straight behind it. |
 | Firearms Can Sneak Attack | off | Whether shots from firearms count. Melee weapons, bare hands and stomps always do. |
@@ -32,7 +32,7 @@ You'll find them under **Configurable Stealth Attacks** in the sandbox settings.
 - **Who has noticed you:** each zombie has a target, the character it's chasing or attacking. A zombie has noticed you when its target is you. It hasn't when it has no target, or its target is someone else. With **Attacks From Behind Are Sneak Attacks** on, a hit also counts when you're behind the zombie, whatever its target. That uses the game's own test for a hit from behind (`isBehind`): you're within about 53° of straight behind it. The check happens as each hit lands, before the zombie reacts, so the first hit on an unaware zombie is a sneak attack and the zombie notices you from then on. All the pellets of one shotgun blast count as one attack.
 - **Damage:** the game tells mods about a hit (Lua's `OnWeaponHitCharacter`) once its damage is worked out but before that damage comes off the zombie's health. Mods can't change the damage at that point, so the mod changes the health instead. It divides the zombie's health by the multiplier just before the hit lands, and multiplies it back straight after (on `OnWeaponHitXp`, which the game fires next). A hit of *D* on health *H* leaves (*H*/*m* − *D*) × *m* = *H* − *m* × *D*: exactly *m* times the damage. The game's own death check runs on the divided health, which reaches zero exactly when the multiplied damage would. So the game itself decides the kill and handles it as usual. Hits the game doesn't follow with `OnWeaponHitXp` (extra shotgun pellets, hits that do no damage) are settled by the next hit on the same zombie or the next tick, whichever comes first.
 - **Instant kills** divide the zombie's health by a billion, so any hit that does damage kills it. A hit that does no damage leaves the zombie's health exactly as it was.
-- **Bonuses stack:** the game already does 1.5× damage when the zombie isn't facing you, more for ground attacks, and has its own random critical hits. The sneak attack multiplier applies on top of all of them.
+- **Bonuses stack:** the game already does 1.5× damage when the zombie isn't facing you, more for ground attacks, and has its own random critical hits. The sneak attack multiplier applies on top of all of them. So at the default 2× to 3×, a sneak attack on a zombie facing away from you does 3× to 4.5× the damage of a head-on hit.
 - **XP** comes from the hit's normal damage, as in vanilla.
 - **Multiplayer:** clients never kill zombies; they wait for the server. So the server applies sneak attacks just as single-player does, using its own view of each zombie, and its death check makes the kill. Players' computers apply them too, because the computer that runs a zombie sends its health to the server. They add the extra damage one tick after the hit: (*m* − 1) times what the hit took off. If a crit would kill, a client leaves the zombie a sliver of health (0.01) and lets the server make the kill.
 

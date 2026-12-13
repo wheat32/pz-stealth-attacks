@@ -28,7 +28,7 @@ local function checkApi()
     check("ZombRandFloat(0, 1) is in range", type(roll) == "number" and roll >= 0 and roll <= 1, roll)
     check("string.format %.2f works", string.format("%.2f", 1.756) == "1.76", string.format("%.2f", 1.756))
     local vars = SandboxVars.ConfigurableStealthAttacks
-    check("sandbox defaults reach SandboxVars", vars ~= nil and vars.MinMultiplier == 1.5 and vars.MaxMultiplier == 2
+    check("sandbox defaults reach SandboxVars", vars ~= nil and vars.MinMultiplier == 2 and vars.MaxMultiplier == 3
         and vars.InstantKill == false and vars.BehindCountsAsUnaware == false
         and vars.IncludeFirearms == false and vars.ShowText == true,
         vars and (tostring(vars.MinMultiplier) .. "/" .. tostring(vars.MaxMultiplier)))
@@ -127,8 +127,8 @@ local function checkHits()
         tostring(aware) .. " vs " .. normal)
     setOption("InstantKill", false)
     checkBehind(player, axe)
-    setOption("MinMultiplier", 1.5)
-    setOption("MaxMultiplier", 2.0)
+    setOption("MinMultiplier", 2.0)
+    setOption("MaxMultiplier", 3.0)
 end
 
 local function run()
